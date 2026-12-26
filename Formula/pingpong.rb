@@ -2,28 +2,28 @@
 class Pingpong < Formula
   desc "Run the API tests of a PingPong project, and send requests"
   homepage "https://www.playpingpong.app"
-  version "1.0.0"
+  version "1.0.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.0/pingpong-macos-arm64.tar.gz"
-      sha256 "becbb07c4435424fdd549f540d68b4f5edae5afe108cbb4a000a2720fc28aac1"
+      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.1/pingpong-macos-arm64.tar.gz"
+      sha256 "0dab22b4e9833c2ec60d9609349d8c4c888408515ac73719ce0d48c800ad02d6"
     end
     on_intel do
-      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.0/pingpong-macos-x64.tar.gz"
-      sha256 "c5c5a1e3c0251171cc504f89ab96da0eb24895639542a999b01164f6b12af0b2"
+      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.1/pingpong-macos-x64.tar.gz"
+      sha256 "aaf080e476c91c7dd6ee433334d88759daf1d5377de2b4c9ecbf43a377b026cc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.0/pingpong-linux-arm64.tar.gz"
-      sha256 "b3e82d316fa0a426c3811f1238323d4e33139e3f83aabe172f6fed5a141b14ab"
+      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.1/pingpong-linux-arm64.tar.gz"
+      sha256 "462386f2320556a36bc1bfe5dad24cdd483366691ed8ea6c5cddec6752768538"
     end
     on_intel do
-      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.0/pingpong-linux-x64.tar.gz"
-      sha256 "3eb31347714cb62f0093a02c5f336d3d9376b2b00ee7e9906f938efc891f7724"
+      url "https://github.com/play-pingpong/pingpong-cli/releases/download/v1.0.1/pingpong-linux-x64.tar.gz"
+      sha256 "65257330867abb231cf2ccaa6c1012ff3841dc993f38d924736b4cf83a22b91d"
     end
   end
 
